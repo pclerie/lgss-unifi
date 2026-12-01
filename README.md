@@ -6,11 +6,17 @@ The latest version of the controller also required an upgrade to *JDK 17*. In th
 
 ## Updates
 
+### Tag 0.6 - Update Network Application to v10.5.67 (01-Dec-2026)
+
+Changed package source for the network controller to a simple download instead of using the APT repository. Not all versions make it to the repository. So I've been tracking the [published releases](https://community.ui.com/releases).
+
+### Tag 0.5 - Update Network Application to v10.4.57 (02-Jul-2026)
+
 ### Tag 0.4 - Upgrade to Unifi 9.3.45.0 (30-Jul-2025)
 
 Version 9.3.45 was uploaded to the repository. There was an earlier 9.3.43, published earlier this month which never made it to the repository, which is why it was not snapped.
 
-This release will also add a ARM64 build specifically for the **Raspberry Pi 5**. I finally acquired a Pi 5 to test it. I got the *8GB* version, but I see no reason why it would not run on the *2GB*. 
+This release will also add a ARM64 build specifically for the **Raspberry Pi 5**. I finally acquired a Pi 5 to test it. I got the *8GB* version, but I see no reason why it would not run on the *2GB*.
 
 ### Tag 0.3 - Upgrade to Unifi 9.2.87.0 (17-Jun-2025)
 
