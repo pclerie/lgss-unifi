@@ -73,12 +73,13 @@ apps:
 
 parts:
   unifi:
-    plugin: nil
+    source-type: deb
+    source: https://dl.ui.com/unifi/10.5.67-y6o74ax798/unifi_sysvinit_all.deb
+    plugin: dump
     build-packages:
       - ca-certificates-java
     stage-packages:
       - openjdk-25-jre-headless
-      - unifi
     override-build: |
       snapcraftctl build
       VER="$(cat $SNAPCRAFT_PART_INSTALL/usr/lib/unifi/webapps/ROOT/app-unifi/.version | \
@@ -112,7 +113,6 @@ lint:
       - usr/lib/x86_64-linux-gnu/libGLX_mesa.so.*
       - usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.*
       - usr/lib/x86_64-linux-gnu/libdrm_intel.so.*
-#      - usr/lib/x86_64-linux-gnu/lib.so.*
 #      - usr/lib/x86_64-linux-gnu/lib.so.*
 
     - library:
@@ -185,3 +185,6 @@ lint:
       - usr/lib/unifi/lib/native/Linux/aarch64/libubnt_sdnotify_jni.so
       - usr/lib/unifi/lib/native/Linux/aarch64/libubnt_webrtc_jni.so
 
+      # New as of 10.5.67
+      - usr/lib/x86_64-linux-gnu/libjpeg.so.*
+      - usr/lib/x86_64-linux-gnu/liblcms2.so.*
