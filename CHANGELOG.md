@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## 0.6.0 - 2026-12-01
+#### Features
+- Update README.md - (048040e) - Philippe Clérié
+- build from *unifi* download instead of repository - (4baa5ef) - Philippe Clérié
+
+- - -
+
 ## 0.5.0 - 2026-07-02
 #### Features
 - Update to Java 25 - (a5f539f) - Philippe Clérié
