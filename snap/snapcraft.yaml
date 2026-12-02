@@ -82,14 +82,14 @@ parts:
       - openjdk-25-jre-headless
     override-build: |
       snapcraftctl build
-      VER="$(cat $SNAPCRAFT_PART_INSTALL/usr/lib/unifi/webapps/ROOT/app-unifi/.version | \
+      VER="$(cat $CRAFT_PART_INSTALL/usr/lib/unifi/webapps/ROOT/app-unifi/.version | \
            sed 's/-.*$//')"
       snapcraftctl set-version $VER
     override-prime: |
       snapcraftctl prime
       rm -f usr/lib/jvm/java-25-openjdk-*/lib/security/cacerts
-      ln -sf /snap/$SNAPCRAFT_PROJECT_NAME/current/usr/bin/mongod \
-        $SNAPCRAFT_PRIME/usr/lib/unifi/bin/mongod
+      ln -sf /snap/$CRAFT_PROJECT_NAME/current/usr/bin/mongod \
+        $CRAFT_PRIME/usr/lib/unifi/bin/mongod
 
   launcher:
     plugin: dump
