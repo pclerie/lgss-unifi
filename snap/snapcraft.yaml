@@ -89,6 +89,7 @@ parts:
       snapcraftctl set-version $VER
     override-prime: |
       snapcraftctl prime
+      ln -nsf usr/lib/unifi/bin/unifi.init etc/init.d/unifi
       rm -f usr/lib/jvm/java-25-openjdk-*/lib/security/cacerts
       ln -sf /snap/$CRAFT_PROJECT_NAME/current/usr/bin/mongod \
         $CRAFT_PRIME/usr/lib/unifi/bin/mongod
