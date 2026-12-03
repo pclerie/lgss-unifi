@@ -25,19 +25,6 @@ platforms:
     build-on: arm64
     build-for: arm64
 
-package-repositories:
-  - type: apt
-    components: [ubiquiti]
-    suites: [stable]
-    key-id: 4A228B2D358A5094178285BE06E85760C0A52C50
-    url: https://dl.ui.com/unifi/debian
-
-  - type: apt
-    components: [multiverse]
-    suites: [noble/mongodb-org/8.0]
-    key-id: 4B0752C1BCA238C0B4EE14DC41DE058A4E7DCA05
-    url: https://repo.mongodb.org/apt/ubuntu
-
 layout:
    /usr/lib/unifi/bin:
      bind: $SNAP/usr/lib/unifi/bin
@@ -72,6 +59,21 @@ apps:
       - network
 
 parts:
+  mongodb:
+    source-type: deb
+    source:
+      - on amd64: https://repo.mongodb.org/apt/ubuntu/dists/noble/mongodb-org/8.3/multiverse/binary-amd64/mongodb-org-server_8.3.17_amd64.deb
+      - on arm64: https://repo.mongodb.org/apt/ubuntu/dists/noble/mongodb-org/8.3/multiverse/binary-arm64/mongodb-org-server_8.3.17_arm64.deb
+    plugin: dump
+    stage-packages:
+      - libcurl4t64
+      - libldap2
+      - libnghttp2-14
+      - libpsl5t64
+      - librtmp1
+      - libsasl2-2
+      - libssh-4
+
   unifi:
     source-type: deb
     source: https://dl.ui.com/unifi/10.5.67-y6o74ax798/unifi_sysvinit_all.deb
