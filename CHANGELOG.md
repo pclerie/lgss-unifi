@@ -2,6 +2,16 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## 0.7.0 - 2026-12-03
+#### Features
+- use deb package to source *mongodb* - (9e84067) - Philippe Clérié
+- switch to *CRAFT* syntax for environment vars - (bf4d56d) - Philippe Clérié
+#### Bug Fixes
+- fix incorrect symlink - (338123e) - Philippe Clérié
+- old config had a small incompatibity with updated *cocogitto* - (a3aed5b) - Philippe Clérié
+
+- - -
+
 ## 0.6.0 - 2026-12-01
 #### Features
 - Update README.md - (048040e) - Philippe Clérié
