@@ -78,19 +78,17 @@ parts:
     source-type: deb
     source: https://dl.ui.com/unifi/10.5.67-y6o74ax798/unifi_sysvinit_all.deb
     plugin: dump
-    build-packages:
-      - ca-certificates-java
     stage-packages:
+      - ca-certificates-java
       - openjdk-25-jre-headless
     override-build: |
-      snapcraftctl build
+      craftctl default
       VER="$(cat $CRAFT_PART_INSTALL/usr/lib/unifi/webapps/ROOT/app-unifi/.version | \
            sed 's/-.*$//')"
-      snapcraftctl set-version $VER
+      craftctl set version="$VER"
     override-prime: |
-      snapcraftctl prime
+      craftctl default
       ln -nsf usr/lib/unifi/bin/unifi.init etc/init.d/unifi
-      rm -f usr/lib/jvm/java-25-openjdk-*/lib/security/cacerts
       ln -sf /snap/$CRAFT_PROJECT_NAME/current/usr/bin/mongod \
         $CRAFT_PRIME/usr/lib/unifi/bin/mongod
 
@@ -100,6 +98,14 @@ parts:
     source: scripts/launcher.sh
     organize:
       launcher.sh: bin/launcher.sh
+    permissions:
+      - path: bin/launcher.sh
+        mode: '0755'
+
+    #override-build: |
+      #!/bin/bash
+    #  craftctl default
+    #  chmod 0755 $CRAFT_PART_INSTALL/launcher.sh
 
   deploy-certificate:
     plugin: dump
@@ -107,6 +113,14 @@ parts:
     source: scripts/unifi_deploy_certificate.sh
     organize:
       unifi_deploy_certificate.sh: bin/unifi_deploy_certificate.sh
+    permissions:
+      - path: bin/unifi_deploy_certificate.sh
+        mode: '0755'
+
+    #override-build: |
+      #!/bin/bash
+    #  craftctl default
+    #  chmod 0755 $CRAFT_PART_INSTALL/unifi_deploy_certificate.sh
 
 lint:
   ignore:
