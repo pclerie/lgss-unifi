@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## 0.8.1 - 2026-12-23
+#### Bug Fixes
+- restore line removing Java certificates external link - (dc055c4) - Philippe Clérié
+#### Miscellaneous Chores
+- remove commented out code - (68294c6) - Philippe Clérié
+
+- - -
+
 ## 0.8.0 - 2026-12-23
 #### Features
 - update to CRAFT* environment - (20481b9) - Philippe Clérié
