@@ -91,6 +91,7 @@ parts:
       ln -nsf usr/lib/unifi/bin/unifi.init etc/init.d/unifi
       ln -sf /snap/$CRAFT_PROJECT_NAME/current/usr/bin/mongod \
         $CRAFT_PRIME/usr/lib/unifi/bin/mongod
+      rm -f usr/lib/jvm/java-25-openjdk-*/lib/security/cacerts
 
   launcher:
     plugin: dump
