@@ -2,4 +2,6 @@ COMMIT_MESSAGE
 RELEASE_MESSAGE
 *.snap
 accounts
-
+DEBUG_ENV.sh
+cert.tar
+cli.ini
