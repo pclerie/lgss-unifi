@@ -46,7 +46,7 @@
 UNIFI_DATA=${SNAP_DATA}/data
 
 # *Java* file path
-JAVA_BIN=${SNAP}/usr/lib/jvm/java-17-openjdk-${SNAP_ARCH}/bin
+JAVA_BIN=${SNAP}/usr/lib/jvm/java-25-openjdk-${SNAP_ARCH}/bin
 
 # Keystore parameters
 KEYSTORE_FILE=${UNIFI_DATA}/keystore
