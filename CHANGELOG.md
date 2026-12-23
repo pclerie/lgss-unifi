@@ -2,6 +2,16 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## 0.8.0 - 2026-12-23
+#### Features
+- update to CRAFT* environment - (20481b9) - Philippe Clérié
+#### Bug Fixes
+- update Java version - (b1fb9b2) - Philippe Clérié
+#### Miscellaneous Chores
+- update .gitignore - (f99da6f) - Philippe Clérié
+
+- - -
+
 ## 0.7.0 - 2026-12-03
 #### Features
 - use deb package to source *mongodb* - (9e84067) - Philippe Clérié
