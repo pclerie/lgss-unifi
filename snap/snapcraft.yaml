@@ -103,11 +103,6 @@ parts:
       - path: bin/launcher.sh
         mode: '0755'
 
-    #override-build: |
-      #!/bin/bash
-    #  craftctl default
-    #  chmod 0755 $CRAFT_PART_INSTALL/launcher.sh
-
   deploy-certificate:
     plugin: dump
     source-type: file
@@ -117,11 +112,6 @@ parts:
     permissions:
       - path: bin/unifi_deploy_certificate.sh
         mode: '0755'
-
-    #override-build: |
-      #!/bin/bash
-    #  craftctl default
-    #  chmod 0755 $CRAFT_PART_INSTALL/unifi_deploy_certificate.sh
 
 lint:
   ignore:
