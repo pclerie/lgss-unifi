@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## 0.9.0 - 2026-12-24
+#### Features
+- update Network Application to 10.6.111.0 - (4c73aaf) - Philippe Clérié
+
+- - -
+
 ## 0.8.1 - 2026-12-23
 #### Bug Fixes
 - restore line removing Java certificates external link - (dc055c4) - Philippe Clérié
