@@ -76,7 +76,7 @@ parts:
 
   unifi:
     source-type: deb
-    source: https://dl.ui.com/unifi/10.5.67-y6o74ax798/unifi_sysvinit_all.deb
+    source: https://dl.ui.com/unifi/10.6.111-21dmpj9br8/unifi_sysvinit_all.deb
     plugin: dump
     stage-packages:
       - ca-certificates-java
